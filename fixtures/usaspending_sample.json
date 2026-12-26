@@ -1,0 +1,51 @@
+{
+  "spending_level": "awards",
+  "limit": 3,
+  "results": [
+    {
+      "Award ID": "W911QX25C0002",
+      "Recipient Name": "ECS FEDERAL, LLC",
+      "Award Amount": 90405969.67,
+      "Awarding Agency": "Department of Defense",
+      "Awarding Sub Agency": "Department of the Army",
+      "Start Date": "2025-01-30",
+      "End Date": "2027-09-24",
+      "Description": "RESEARCH, DEVELOP, AND DEPLOY ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING (AI/ML) MODELS WITH CLOUD INFRASTRUCTURE.",
+      "NAICS Code": "541715",
+      "NAICS Description": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES",
+      "Contract Award Type": "DEFINITIVE CONTRACT",
+      "Place of Performance State Code": "VA",
+      "generated_internal_id": "CONT_AWD_W911QX25C0002_9700_-NONE-_-NONE-"
+    },
+    {
+      "Award ID": "GS35F0119Y",
+      "Recipient Name": "ACME DATA SYSTEMS INC",
+      "Award Amount": "2500000.50",
+      "Awarding Agency": "General Services Administration",
+      "Awarding Sub Agency": "Federal Acquisition Service",
+      "Start Date": "2026-01-15",
+      "End Date": "2028-01-14",
+      "Description": "Zero trust cybersecurity monitoring and automated cloud compliance analytics.",
+      "NAICS Code": "541512",
+      "NAICS Description": "Computer Systems Design Services",
+      "Award Type": "DELIVERY ORDER",
+      "Place of Performance State Code": "MD",
+      "generated_internal_id": "CONT_AWD_GS35F0119Y_4732_GS35F0119Y_4732"
+    },
+    {
+      "Award ID": "FA865026C0099",
+      "Recipient Name": "HEARTLAND FACILITIES CORP",
+      "Award Amount": 45000,
+      "Awarding Agency": "Department of the Air Force",
+      "Awarding Sub Agency": "Air Force Materiel Command",
+      "Start Date": "2026-03-01",
+      "End Date": "2026-09-30",
+      "Description": "Routine HVAC maintenance and building filter replacement services.",
+      "NAICS Code": "238220",
+      "NAICS Description": "Plumbing, Heating, and Air-Conditioning Contractors",
+      "Contract Award Type": "PURCHASE ORDER",
+      "Place of Performance State Code": "OH",
+      "generated_internal_id": "CONT_AWD_FA865026C0099_5700_-NONE-_-NONE-"
+    }
+  ]
+}

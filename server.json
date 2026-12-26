@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.bladesofhammer-cell/federal-contract-radar",
+  "title": "Federal Contract Radar",
+  "description": "Normalize USASpending.gov contract awards and Federal Register notices with zero API keys.",
+  "version": "1.0.0",
+  "websiteUrl": "https://bladesofhammer-cell.github.io/catalog/",
+  "repository": {
+    "url": "https://github.com/bladesofhammer-cell/federal-contract-radar",
+    "source": "github",
+    "id": "1512702724"
+  },
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "transport": "stdio",
+      "entrypoint": "python mcp_server.py",
+      "sampleFeedUrl": "https://bladesofhammer-cell.github.io/feeds/federal-contract-radar.json",
+      "tools": [
+        "normalize_usaspending_awards",
+        "normalize_federal_register",
+        "fetch_recent_ai_awards",
+        "fetch_federal_register_notices"
+      ],
+      "distributionNote": "Run from source via stdio (`python mcp_server.py`) or self-host via Dockerfile. Add a PyPI/OCI package or /mcp Streamable HTTP endpoint before publishing to registry.modelcontextprotocol.io."
+    }
+  }
+}

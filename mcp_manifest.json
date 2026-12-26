@@ -1,0 +1,15 @@
+{
+  "name": "federal-contract-radar",
+  "version": "1.0.0",
+  "description": "Zero-key USASpending.gov contract award and Federal Register regulatory notice normalizer with deterministic relevance scoring and comment-deadline urgency flags. Pure Python stdlib, zero LLM calls.",
+  "transport": "stdio",
+  "command": "python",
+  "args": ["mcp_server.py"],
+  "tools": [
+    "normalize_usaspending_awards",
+    "normalize_federal_register",
+    "fetch_recent_ai_awards",
+    "fetch_federal_register_notices"
+  ],
+  "tags": ["govcon", "usaspending", "federal-register", "contracts", "regulations", "compliance", "mcp"]
+}

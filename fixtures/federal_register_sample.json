@@ -1,0 +1,64 @@
+{
+  "count": 4,
+  "results": [
+    {
+      "document_number": "2026-99001",
+      "title": "Artificial Intelligence Model Safety Reporting Requirements",
+      "type": "PROPOSED RULE",
+      "action": "Notice of proposed rulemaking; request for comment.",
+      "agencies": [
+        {"name": "Department of Commerce"},
+        {"name": "National Institute of Standards and Technology"}
+      ],
+      "publication_date": "2026-12-20",
+      "comments_close_on": "2027-01-05",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/20/2026-99001/ai-model-safety",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-20/pdf/2026-99001.pdf",
+      "abstract": "Proposes reporting obligations for frontier generative AI and large language model developers.",
+      "excerpts": "Applies to artificial intelligence training runs exceeding specified compute thresholds."
+    },
+    {
+      "document_number": "2026-99002",
+      "title": "Federal Acquisition Cybersecurity Standards",
+      "type": "RULE",
+      "action": "Final rule.",
+      "agencies": [
+        {"name": "General Services Administration"}
+      ],
+      "publication_date": "2026-12-18",
+      "comments_close_on": "2026-12-25",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/18/2026-99002/cybersecurity-standards",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/pdf/2026-99002.pdf",
+      "abstract": "Updates cloud security requirements for civilian federal contractors."
+    },
+    {
+      "document_number": "2026-99003",
+      "title": "Request for Information on Forensic Practices in Deepfake Detection",
+      "type": "NOTICE",
+      "action": "Request for information.",
+      "agencies": [
+        {"name": "Department of Homeland Security"}
+      ],
+      "publication_date": "2026-12-22",
+      "comments_close_on": "2027-02-15",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-99003/deepfake-detection",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/pdf/2026-99003.pdf",
+      "abstract": "Seeks public input on computer vision methods for synthetic media authentication."
+    },
+    {
+      "document_number": "2026-99004",
+      "title": "Executive Order on Federal AI Procurement",
+      "type": "PRESDOCU",
+      "action": "Executive Order 14999.",
+      "agencies": [
+        {"name": "Executive Office of the President"}
+      ],
+      "publication_date": "2026-12-10",
+      "comments_close_on": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/10/2026-99004/eo-ai-procurement",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-99004.pdf",
+      "abstract": "Establishes governance principles for agency adoption of automation tools.",
+      "excerpts": "Directs agencies to evaluate artificial intelligence vendors for resilience."
+    }
+  ]
+}

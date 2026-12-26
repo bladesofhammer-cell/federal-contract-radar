@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: federal-contract-radar
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: X402_ENABLED
+        value: "false"
